@@ -1,10 +1,10 @@
 # PokeAuto Privacy Policy
 
-**Effective Date: December 17, 2026**
+**Effective Date: December 18, 2026**
 
 ## 1. Introduction
 
-PokeAuto is an independently developed Twitch Extension that allows viewers to interact with live Pokémon party information during a broadcaster's stream.
+PokeAuto is an independently developed Twitch Extension and Windows companion application that allows viewers to interact with live Pokémon party information during a broadcaster's stream.
 
 ## 2. Information Processed
 
@@ -20,35 +20,81 @@ PokeAuto processes gameplay information provided through Pokélink, including:
 - Moves and power points (PP)
 - Party positions and overlay configuration
 
-This information is used to provide the interactive Pokémon statistics displayed on Twitch.
+PokeAuto also processes Twitch account identifiers, temporary pairing codes, application session information, and gameplay update timestamps to provide account authorization and synchronization.
+
+The broadcaster's Pokélink username is stored in the local companion application's settings.
 
 ## 3. How Information Is Used
 
-PokeAuto receives gameplay information through its local companion application and transmits relevant updates through Twitch's extension services so viewers can access current Pokémon information.
+Information is processed to:
 
-Broadcasters should avoid using sensitive personal information in Pokémon nicknames or other publicly displayed gameplay information.
+- Connect broadcasters to their Twitch accounts.
+- Authenticate the PokeAuto companion application.
+- Synchronize Pokémon party information.
+- Display interactive Pokémon statistics to viewers.
+- Maintain overlay configuration.
+- Prevent unauthorized access and abuse.
 
-## 4. Third Party Services
+PokeAuto does not require broadcasters to enter their Twitch password directly into the companion application. Twitch authorization is handled through Twitch's authorization services.
 
-PokeAuto works with Twitch and Pokélink. These services operate independently and may process information according to their own privacy policies.
+## 4. Public Gameplay Information
 
-Twitch Privacy Policy: https://www.twitch.tv/p/en/legal/privacy-notice/
+Gameplay information and overlay configurations are transmitted to the PokeAuto backend and made available to viewers.
 
-PokeAuto is not officially affiliated with Twitch, Pokélink, Nintendo, Game Freak, or The Pokémon Company.
+This information is publicly accessible through the PokeAuto backend using the broadcaster's Twitch channel ID, including outside the Twitch extension.
 
-## 5. Data Security
+Broadcasters should avoid including sensitive personal information in Pokémon nicknames or other gameplay information.
 
-Broadcasters are responsible for protecting their local application settings, Twitch credentials, and authentication information.
+## 5. Data Storage and Security
 
-## 6. User Controls
+PokeAuto uses Cloudflare services to operate its backend and store information required for authentication and gameplay synchronization.
 
-Viewers can stop interacting with PokeAuto at any time. Broadcasters can stop sharing gameplay updates by stopping the local companion application or disabling the extension.
+The Windows companion application stores its PokeAuto session token locally using Windows Data Protection API (DPAPI) encryption.
 
-## 7. Changes to This Policy
+Backend pairing codes and application session tokens are stored as cryptographic hashes. Temporary pairing codes expire after 10 minutes, and application sessions expire after 30 days unless revoked earlier.
+
+PokeAuto uses HTTPS for communication with its backend and implements authentication, input validation, and rate limiting to help protect its services.
+
+No method of electronic storage or transmission can guarantee absolute security.
+
+## 6. Data Retention
+
+Gameplay information, overlay configurations, and authentication records may remain stored after a broadcaster stops using PokeAuto.
+
+Stopping the companion application or disconnecting a Twitch account does not automatically delete previously stored gameplay information.
+
+Users may contact PokeAuto Support to request deletion of information associated with their account.
+
+## 7. Third Party Services
+
+PokeAuto works with Twitch, Pokélink, and Cloudflare. These services operate independently and may process information according to their own privacy policies.
+
+Twitch Privacy Policy:
+https://www.twitch.tv/p/en/legal/privacy-notice/
+
+Cloudflare Privacy Policy:
+https://www.cloudflare.com/privacypolicy/
+
+PokeAuto is not officially affiliated with Twitch, Pokélink, Cloudflare, Nintendo, Game Freak, or The Pokémon Company.
+
+## 8. User Controls
+
+Viewers can stop interacting with PokeAuto at any time.
+
+Broadcasters can:
+
+- Stop sharing new gameplay updates by closing the companion application.
+- Disable the Twitch extension.
+- Revoke their PokeAuto application session by selecting Disconnect Twitch.
+- Request deletion of stored information by contacting PokeAuto Support.
+
+Disabling the Twitch extension alone does not necessarily stop the companion application from transmitting gameplay updates.
+
+## 9. Changes to This Policy
 
 This Privacy Policy may be updated as PokeAuto develops or introduces additional features. Changes will be reflected on this page.
 
-## 8. Contact Information
+## 10. Contact Information
 
 For privacy questions, concerns, or requests regarding your information, please contact:
 
