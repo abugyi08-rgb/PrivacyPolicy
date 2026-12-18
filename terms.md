@@ -1,50 +1,80 @@
 # PokeAuto Terms of Service
 
-**Effective Date: December 17, 2026**
+**Effective Date: December 18, 2026**
 
 ## 1. Acceptance of Terms
 
-By using PokeAuto, you agree to these Terms of Service. If you disagree with these terms, you may discontinue using the extension.
+By using PokeAuto, you agree to these Terms of Service. If you disagree with these terms, discontinue using PokeAuto.
 
 ## 2. Description of Service
 
-PokeAuto is an independently developed Twitch Extension that allows viewers to interact with live Pokémon party information during a broadcaster's stream.
+PokeAuto is an independently developed Twitch Extension and Windows companion application that allows viewers to interact with live Pokémon party information during a broadcaster's stream.
 
 PokeAuto uses gameplay information provided through Pokélink to display Pokémon statistics, abilities, moves, and other party information.
 
-## 3. Acceptable Use
+## 3. Public Beta and Compatibility
+
+PokeAuto is currently available as a public beta. Users may experience bugs, interruptions, compatibility issues, or incomplete features.
+
+Compatibility with all Windows configurations, games, and emulators is not guaranteed.
+
+Users should not disable antivirus software, Smart App Control, or other security protections to operate PokeAuto.
+
+## 4. Acceptable Use
 
 Users agree to use PokeAuto responsibly and in accordance with Twitch's Terms of Service and Community Guidelines.
 
-Users must not intentionally disrupt, exploit, or misuse the extension.
+Users must not intentionally:
 
-## 4. Accuracy of Information
+- Disrupt or exploit PokeAuto or its backend services.
+- Attempt to access another user's account or authentication information without authorization.
+- Submit malicious or harmful data.
+- Abuse application services or bypass security restrictions.
+- Use PokeAuto for unlawful purposes.
+
+## 5. Account Authorization
+
+Broadcasters must authorize their own Twitch accounts to connect the PokeAuto companion application.
+
+Users are responsible for protecting their temporary pairing codes, local session information, and account credentials.
+
+Broadcasters may revoke their PokeAuto application session using the Disconnect Twitch feature.
+
+## 6. Accuracy of Information
 
 PokeAuto relies on information provided by external applications. Pokémon statistics, regional forms, moves, and other gameplay information may occasionally be inaccurate or incomplete, particularly when using modified Pokémon games.
 
-## 5. Third Party Services and Intellectual Property
+## 7. Third Party Services and Intellectual Property
 
-PokeAuto is an independent project and is not officially affiliated with or endorsed by Twitch, Pokélink, Nintendo, Game Freak, or The Pokémon Company.
+PokeAuto is an independent fan project and is not officially affiliated with or endorsed by Twitch, Pokélink, Cloudflare, Nintendo, Game Freak, or The Pokémon Company.
 
 Pokémon names, characters, artwork, and associated trademarks belong to their respective rights holders.
 
-## 6. Availability
+PokeAuto does not provide or distribute game ROMs. Users are responsible for ensuring that their use of games, emulators, and third party software complies with applicable laws and terms.
 
-PokeAuto is provided as available. Features may be modified, updated, or discontinued at any time.
+## 8. Availability
 
-## 7. Limitation of Liability
+PokeAuto is provided as available. Features may be modified, updated, suspended, or discontinued at any time.
 
-To the extent permitted by applicable law, PokeAuto is provided without warranties regarding accuracy, reliability, or uninterrupted availability.
+Access may be restricted in response to abuse, unauthorized activity, or violations of these terms.
 
-## 8. Privacy
+## 9. Disclaimer and Limitation of Liability
 
-Information about how PokeAuto processes gameplay data is available in our [Privacy Policy](privacy.html).
+To the extent permitted by applicable law, PokeAuto is provided as is and as available, without warranties regarding accuracy, reliability, compatibility, security, or uninterrupted availability.
 
-## 9. Changes to These Terms
+To the extent permitted by applicable law, PokeAuto and its developer are not liable for damages resulting from the use of or inability to use the service.
+
+Nothing in these terms limits rights or protections that cannot lawfully be excluded.
+
+## 10. Privacy
+
+Information about how PokeAuto processes, stores, and shares information is available in our [Privacy Policy](https://abugyi08-rgb.github.io/PrivacyPolicy/privacy.html).
+
+## 11. Changes to These Terms
 
 These terms may be updated as PokeAuto develops. Updated terms will be published on this page.
 
-## 10. Contact Information
+## 12. Contact Information
 
 For questions, technical support, or feedback, please contact:
 
